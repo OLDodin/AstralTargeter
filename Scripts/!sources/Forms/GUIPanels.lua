@@ -311,7 +311,7 @@ function CreatePlayerPanel(aParentPanel, aX, aY, aRaidMode, aFormSettings)
 	move(playerBar.textWdg, arrowWdgWidth+distWdgWidth+zDistWdgWidth+3, -5)
 	resize(playerBar.textWdg, panelWidth-nameStartPos)
 
-	playerBar.textWdg:SetEllipsis(true)
+	playerBar.textWdg:SetTextStyle({ellipsis = true})
 		
 	resize(playerBar.barBackgroundWdg, panelWidth, panelHeight)
 	resize(playerBar.farBarBackgroundWdg, panelWidth, panelHeight)
